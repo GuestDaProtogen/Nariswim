@@ -14,7 +14,7 @@ It uses two **Seeed Studio XIAO nRF52840** boards — one as the **Host (coach b
 
 | Role | MCU | Interface | Power | Feedback |
 |------|-----|------------|--------|-----------|
-| **Host** | XIAO nRF52840 (Central) | OLED (SH1106 I²C), 2 control buttons, 1 power button | 3.7 V Li-ion via VBAT | RGB LED, OLED battery display |
+| **Host** | XIAO nRF52840 (Central) | OLED (SH1106 I²C), 2 control buttons, 1 power button | 3.7 V Li-ion via VBAT | OLED display |
 | **Client** | XIAO nRF52840 (Peripheral) | Vibration motor driver, 1 power button | 3.7 V Li-ion via VBAT | Vibration motor patterns |
 
 ---
